@@ -6,6 +6,10 @@ const config: Record<string, { icon: string; tone: string }> = {
   FIX_THE_ERROR: { icon: 'pen', tone: 'coral' },
   TRANSLATE: { icon: 'book2', tone: 'green' },
   REPHRASE: { icon: 'refresh', tone: 'amber' },
+  DIALOGUE_TURN: { icon: 'message', tone: 'sky' },
+  BRANCHING_DIALOGUE: { icon: 'messages', tone: 'amber' },
+  PHRASE_BANK_APPLY: { icon: 'sparkle', tone: 'green' },
+  OPEN_PRODUCTION: { icon: 'writing', tone: 'coral' },
 };
 
 const bgMap: Record<string, string> = {
@@ -46,5 +50,9 @@ export function typeLabel(t: ExerciseType): string {
     FIX_THE_ERROR: 'Fix the error',
     TRANSLATE: 'Translate',
     REPHRASE: 'Rephrase',
+    DIALOGUE_TURN: 'Dialogue turn',
+    BRANCHING_DIALOGUE: 'Branching dialogue',
+    PHRASE_BANK_APPLY: 'Phrase bank',
+    OPEN_PRODUCTION: 'Open production',
   }[t] || t;
 }

@@ -18,7 +18,15 @@ export interface UpdatePreferencesRequest {
   dailyExerciseCount: number;
 }
 
-export type ExerciseType = 'FILL_IN_THE_BLANK' | 'FIX_THE_ERROR' | 'TRANSLATE' | 'REPHRASE';
+export type ExerciseType =
+  | 'FILL_IN_THE_BLANK'
+  | 'FIX_THE_ERROR'
+  | 'TRANSLATE'
+  | 'REPHRASE'
+  | 'DIALOGUE_TURN'
+  | 'BRANCHING_DIALOGUE'
+  | 'PHRASE_BANK_APPLY'
+  | 'OPEN_PRODUCTION';
 
 export type SessionMode = 'GRAMMAR' | 'SCENARIO';
 
@@ -36,6 +44,8 @@ export interface ExerciseDto {
   instruction: string;
   text: string;
   tags: string[];
+  dialogueId?: string;
+  stepIndex?: number;
 }
 
 export interface CheckAnswerRequest {
